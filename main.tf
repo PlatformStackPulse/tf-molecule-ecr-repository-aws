@@ -1,6 +1,6 @@
 # Molecule: ECR Repository with lifecycle policy
 module "repository" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-ecr-repository-aws.git?ref=472c7c3f2bbd821cd631a3f19ed084380f2612af"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-ecr-repository-aws.git?ref=v1.1.0"
   context = module.this.context
 
   image_tag_mutability = var.image_tag_mutability
@@ -8,7 +8,7 @@ module "repository" {
 }
 
 module "lifecycle_policy" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-ecr-lifecycle-policy-aws.git?ref=2939f8e66a85cd201d35947eea61285ce2070015"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-ecr-lifecycle-policy-aws.git?ref=v1.1.0"
   context = module.this.context
 
   repository_name = module.this.id
