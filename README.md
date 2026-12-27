@@ -30,7 +30,7 @@ image-retention lifecycle policy, named and tagged consistently via the tf-label
 
 ```hcl
 module "ecr_repository" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-ecr-repository-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-ecr-repository-aws.git?ref=v1.1.1"
 
   # tf-label naming context
   namespace = "eg"
@@ -48,7 +48,7 @@ Provide a fully custom retention policy instead of the default:
 
 ```hcl
 module "ecr_repository" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-ecr-repository-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-ecr-repository-aws.git?ref=v1.1.1"
 
   namespace = "eg"
   stage     = "prod"
@@ -86,8 +86,8 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_lifecycle_policy"></a> [lifecycle\_policy](#module\_lifecycle\_policy) | git::https://github.com/PlatformStackPulse/tf-atom-ecr-lifecycle-policy-aws.git | 2939f8e66a85cd201d35947eea61285ce2070015 |
-| <a name="module_repository"></a> [repository](#module\_repository) | git::https://github.com/PlatformStackPulse/tf-atom-ecr-repository-aws.git | 472c7c3f2bbd821cd631a3f19ed084380f2612af |
+| <a name="module_lifecycle_policy"></a> [lifecycle\_policy](#module\_lifecycle\_policy) | git::https://github.com/PlatformStackPulse/tf-atom-ecr-lifecycle-policy-aws.git | v1.1.0 |
+| <a name="module_repository"></a> [repository](#module\_repository) | git::https://github.com/PlatformStackPulse/tf-atom-ecr-repository-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
